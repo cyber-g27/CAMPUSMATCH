@@ -1,0 +1,4 @@
+id,firstname,lastname,email,password,address,contact_number,created_at,updated_at,deleted_at
+1,alexis,apresto,alexisapresto@sksu.edu.ph,$2y$10$rRSYlcX8z4/0suWa71U2sOlhMEOJdLArTumJemzoMVz3OFIIEDfPW,"Block 5 Purok Rosal",09751234567,"2026-04-23 14:24:55",,
+2,Jaum,"Deal Cruz",juandelacruz@gmail.com,$2y$10$rSUL6dXOgQc3Ef5sZzsUluqODTWQqaBawmpwa0MNKFfsl6pKuC1JO,JJM5+FCV,09751234567,"2026-04-23 14:28:02",,
+3,maria,gurami,mariagurami@gmail.com,$2y$10$S84cC9RZbNrx.Steqv6W8uh0gKeC6Bqxbbd9t5jVvaWB8pA.g9yp6,"di makita street lake sebu",09751234567,"2026-04-23 14:32:35",,

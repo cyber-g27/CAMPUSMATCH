@@ -1,0 +1,54 @@
+CRITICAL - 2026-04-23 14:22:59 --> ErrorException: Namespace declaration statement has to be the very first statement or after any declare call in the script
+[Method: POST, Route: customer/create]
+in APPPATH\Models\CustomerModel.php on line 3.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-04-23 14:24:02 --> ErrorException: file_put_contents(C:\xampp\htdocs\CI4\writable\data/customers.csv): Failed to open stream: No such file or directory
+[Method: POST, Route: customer/create]
+in APPPATH\Models\BaseModel.php on line 24.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'file_put_contents(C:\\xampp\\htdocs\\CI4\\writable\\data/customers.csv): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\CI4\\app\\Models\\BaseModel.php', 24)
+ 2 APPPATH\Models\BaseModel.php(24): file_put_contents('C:\\xampp\\htdocs\\CI4\\writable\\data/customers.csv', 'id,firstname,lastname,email,password,address,contact_number,created_at,updated_at,deleted_at
+')
+ 3 APPPATH\Models\CustomerModel.php(11): App\Models\BaseModel->__construct()
+ 4 APPPATH\Controllers\CustomerController.php(20): App\Models\CustomerModel->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CustomerController->createcustomer()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CustomerController))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+INFO - 2026-04-23 14:24:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-23 14:27:39 --> ErrorException: fopen(C:\xampp\htdocs\CI4\writable\data/customers.csv): Failed to open stream: Resource temporarily unavailable
+[Method: POST, Route: customer/create]
+in APPPATH\Models\BaseModel.php on line 139.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fopen(C:\\xampp\\htdocs\\CI4\\writable\\data/customers.csv): Failed to open stream: Resource temporarily unavailable', 'C:\\xampp\\htdocs\\CI4\\app\\Models\\BaseModel.php', 139)
+ 2 APPPATH\Models\BaseModel.php(139): fopen('C:\\xampp\\htdocs\\CI4\\writable\\data/customers.csv', 'w')
+ 3 APPPATH\Models\BaseModel.php(111): App\Models\BaseModel->writeAll([...], [...])
+ 4 APPPATH\Controllers\CustomerController.php(21): App\Models\BaseModel->save([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CustomerController->createcustomer()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CustomerController))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+INFO - 2026-04-23 14:28:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-23 14:31:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-23 14:32:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-23 14:32:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-23 14:33:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-23 14:33:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-23 14:34:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-23 14:34:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-23 14:34:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-04-23 14:34:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-23 14:35:16 --> ParseError: syntax error, unexpected string content "Invalid email or password. Plea", expecting ")"
+[Method: GET, Route: customer/login]
+in APPPATH\Controllers\CustomerController.php on line 43.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\CI4\\app\\Controllers\\CustomerController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\CustomerController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\CustomerController')
+ 4 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\CustomerController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
