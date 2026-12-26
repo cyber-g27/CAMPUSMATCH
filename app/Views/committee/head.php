@@ -1,0 +1,1 @@
+<?= view('partials/head', ['title' => $title ?? 'Committee', 'layout' => $layout ?? 'committee', 'me' => $me ?? null]) ?>

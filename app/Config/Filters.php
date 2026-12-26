@@ -11,7 +11,7 @@ use CodeIgniter\Filters\ForceHTTPS;
 use CodeIgniter\Filters\Honeypot;
 use CodeIgniter\Filters\InvalidChars;
 use CodeIgniter\Filters\PageCache;
-use CodeIgniter\Filters\PerformanceToolbar;
+use CodeIgniter\Filters\PerformanceMetrics;
 use CodeIgniter\Filters\SecureHeaders;
 
 class Filters extends BaseConfig
@@ -24,7 +24,7 @@ class Filters extends BaseConfig
         'secureheaders'   => SecureHeaders::class,
         'forcehttps'      => ForceHTTPS::class,
         'pagecache'       => PageCache::class,
-        'performance'     => PerformanceToolbar::class,
+        'performance'     => PerformanceMetrics::class,
         'coordinatorAuth' => CoordinatorAuthFilter::class,
         'scorekeeperAuth' => ScorekeeperAuthFilter::class,
     ];

@@ -6,19 +6,18 @@ use CodeIgniter\Filters\FilterInterface;
 use CodeIgniter\HTTP\RequestInterface;
 use CodeIgniter\HTTP\ResponseInterface;
 
-class AuthFilter implements FilterInterface
+class AdminFilter implements FilterInterface
 {
     public function before(RequestInterface $request, $arguments = null)
     {
-        // Do something here
-        if(!session()->get('islogin')){
-            return redirect()->to('/');
+        // Check the session keys set by Login::callback() / Login::dev()
+        if (! session('is_admin') || empty(session('admin_email'))) {
+            return redirect()->to('/login')->with('error', 'Please sign in as admin.');
         }
-       
     }
 
     public function after(RequestInterface $request, ResponseInterface $response, $arguments = null)
     {
-        // Do something here
+        // Nothing
     }
 }
